@@ -1,191 +1,213 @@
 
-<!-- ================================================= -->
-<!-- NAVYA THOUTI | PROFESSIONAL GITHUB PROFILE        -->
-<!-- ================================================= -->
+<!-- ===================================================== -->
+<!--                 NAVYA THOUTI | GITHUB                 -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080817,50:17113B,100:003B59&height=200&section=header&text=NAVYA%20THOUTI&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%26%20ML%20%7C%20CYBERSECURITY%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=14&descAlignY=65&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080B18,50:171044,100:4B20A8&text=NAVYA%20THOUTI&fontColor=FFFFFF&fontSize=58&fontAlignY=45&stroke=8B5CF6&strokeWidth=1&desc=AI%20%2F%20ML%20%20%7C%20%20CYBERSECURITY%20%20%7C%20%20SOFTWARE%20DEVELOPMENT&descSize=13&descAlignY=68&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Aspiring+AI%2FML+Engineer;Cybersecurity+Enthusiast;Learning+%7C+Building+%7C+Innovating;Exploring+Technology+One+Step+At+A+Time"/>
+### `Aspiring AI/ML Engineer | Cybersecurity Enthusiast`
+
+**Building Intelligent Solutions. Exploring Digital Security. Creating Impact Through Code.**
 
 <br/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
-
-</div>
-
----
-
-## 👩‍💻 ABOUT ME
-
-I'm **Navya Thouti**, a B.Tech 2nd-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
-
-I'm passionate about exploring intelligent technologies, understanding cybersecurity, and developing practical software solutions.
-
-My focus is on building strong technical foundations, gaining hands-on experience, and continuously improving my problem-solving abilities.
-
-- 🎓 Education: B.Tech – CSE (AI & ML)
-- 🤖 Career Interest: Artificial Intelligence & Machine Learning
-- 🔐 Cybersecurity Interest: Ethical Hacking & Security Fundamentals
-- 💻 Development Interest: Software & Web Development
-- 🌱 Currently learning and expanding my technical knowledge.
-
----
-
-## ⚡ TECHNICAL SKILLS
-
-### Programming Languages
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,c" />
-</p>
-
-### Web Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
-### Tools & Technologies
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
----
-
-## 🎯 AREAS OF INTEREST
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 AI & MACHINE LEARNING
-
-- Artificial Intelligence
-- Machine Learning
-- Intelligent Applications
-- Data-driven Solutions
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 CYBERSECURITY
-
-- Cybersecurity Fundamentals
-- Ethical Hacking
-- Network Security
-- Security Analysis
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💻 SOFTWARE DEVELOPMENT
-
-- Programming
-- Web Development
-- Application Development
-- Problem Solving
-
-</td>
-<td width="50%" valign="top">
-
-### 🚀 CONTINUOUS LEARNING
-
-- Exploring New Technologies
-- Practical Implementation
-- Technical Research
-- Open-source Learning
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ PROJECTS
-
-I believe in learning through practical implementation. This section will showcase my development journey.
-
-| Project | Description | Repository |
-|:---|:---|:---|
-| AI/ML Projects | Upcoming intelligent applications | Coming Soon |
-| Cybersecurity Projects | Upcoming security learning projects | Coming Soon |
-| Software Projects | Upcoming software development projects | Coming Soon |
-
-*Project links will be added as repositories become available.*
-
----
-
-## 📊 GITHUB STATISTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=00D9FF&text_color=FFFFFF&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Passionate+About+Artificial+Intelligence;Exploring+Machine+Learning;Learning+Cybersecurity+%26+Ethical+Hacking;Turning+Ideas+Into+Real-World+Projects" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=00D9FF&currStreakLabel=00D9FF"/>
+<img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20ML%20%7C%20CYBERSECURITY-6D28D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-172554?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LOCATION-INDIA-312E81?style=for-the-badge" />
 
 </div>
 
 ---
 
-## 🌐 CAREER OBJECTIVES
+## ◈ ABOUT ME
 
-My long-term vision is to become a skilled technology professional with knowledge across AI/ML and Cybersecurity.
+Hello! I'm **Navya Thouti**, a passionate Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-- Build real-world Artificial Intelligence applications.
-- Develop a strong foundation in Machine Learning.
-- Learn cybersecurity and ethical hacking fundamentals.
-- Improve programming and problem-solving skills.
-- Build meaningful technical projects.
-- Participate in open-source development.
-- Continuously explore emerging technologies.
+I'm interested in exploring how intelligent systems work, understanding digital security, and developing practical software solutions.
+
+- 🎓 Pursuing B.Tech in CSE (Artificial Intelligence & Machine Learning).
+- 💻 Interested in Artificial Intelligence and Machine Learning.
+- 🔐 Exploring Cybersecurity and Ethical Hacking.
+- 🐍 Building programming skills with Python, C and Java.
+- 🌐 Exploring Web Development and software engineering.
+- 🚀 Focused on real-world projects and continuous learning.
+- 🤝 Interested in open-source contributions and collaboration.
+
+**My objective:** Develop strong technical foundations and grow into a skilled AI/ML Engineer and Cybersecurity Professional.
 
 ---
 
-## 🤝 CONNECT WITH ME
+## ◈ EDUCATION
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+| Education | Details |
+|:---|:---|
+| Degree | Bachelor of Technology (B.Tech) |
+| Branch | Computer Science and Engineering |
+| Specialization | Artificial Intelligence & Machine Learning |
+| Current Year | 2nd Year |
+| Location | India |
 
 </div>
 
 ---
 
+## ◈ TECHNICAL SKILLS
+
+### Programming Languages
+
 <div align="center">
 
-### CODE. LEARN. SECURE. INNOVATE.
+<img src="https://skillicons.dev/icons?i=python,c,java,html,css,javascript&theme=dark" />
 
-*Building knowledge today. Creating technology for tomorrow.*
+</div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080817,50:17113B,100:003B59&height=110&section=footer"/>
+### AI & Machine Learning
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&theme=dark" />
+
+</div>
+
+<sub>Currently building foundations in AI/ML, data processing and intelligent systems.</sub>
+
+### Cybersecurity Interests
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Cybersecurity-18181B?style=for-the-badge&logo=hackthebox&logoColor=9F7AEA" />
+<img src="https://img.shields.io/badge/Ethical_Hacking-18181B?style=for-the-badge&logo=kalilinux&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/Network_Security-18181B?style=for-the-badge&logo=cisco&logoColor=60A5FA" />
+<img src="https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Information_Security-18181B?style=for-the-badge&logo=proton&logoColor=A78BFA" />
+
+</div>
+
+<sub>Exploring security fundamentals, networking, ethical hacking concepts and secure computing.</sub>
+
+### Tools & Technologies
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux&theme=dark" />
+
+</div>
+
+---
+
+## ◈ CURRENTLY LEARNING
+
+<div align="center">
+
+| Domain | Learning Focus |
+|:---|:---|
+| 🤖 AI & ML | Machine Learning Fundamentals |
+| 🐍 Python | Core Python & OOP |
+| 🧠 DSA | Data Structures & Algorithms |
+| 🔐 Cybersecurity | Networking & Security Fundamentals |
+| 🌐 Web Development | HTML, CSS & JavaScript |
+| ⚙️ Development | Git, GitHub & Project Building |
+
+</div>
+
+---
+
+## ◈ FEATURED PROJECTS
+
+I'm continuously working towards building practical projects that demonstrate my technical knowledge.
+
+<div align="center">
+
+| Project | Description | Technology |
+|:---|:---|:---|
+| 🤖 AI/ML Project | Coming Soon | Python, ML |
+| 🔐 Cybersecurity Project | Coming Soon | Python, Security |
+| 🌐 Web Development Project | Coming Soon | HTML, CSS, JS |
+
+</div>
+
+**More projects will be added as I continue learning and building.**
+
+---
+
+## ◈ GITHUB STATISTICS
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=080B18&title_color=A78BFA&icon_color=8B5CF6&text_color=E2E8F0&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=midnight-purple&hide_border=true&bg_color=080B18&title_color=A78BFA&text_color=E2E8F0" />
+
+</div>
+
+---
+
+## ◈ CONTRIBUTION STREAK
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=midnight-purple&hide_border=true&background=080B18&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
+
+</div>
+
+---
+
+## ◈ CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=080B18&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## ◈ CONNECT WITH ME
+
+<div align="center">
+
+I'm always interested in learning, sharing knowledge and connecting with fellow developers.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<br/><br/>
+
+</div>
+
+---
+
+## ◈ MY PERSONAL PHILOSOPHY
+
+<div align="center">
+
+### "Think Beyond Limits. Build With Intelligence. Secure The Future."
+
+*Every line of code is an opportunity to learn, innovate and create something meaningful.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:312E81,100:7C3AED&height=120&section=footer" width="100%" />
 
 </div>
